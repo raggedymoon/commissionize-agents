@@ -1,0 +1,10 @@
+{
+  "tables": [
+    "profiles",
+    "referrals"
+  ],
+  "routes": [
+    "/generate",
+    "/track"
+  ]
+}
